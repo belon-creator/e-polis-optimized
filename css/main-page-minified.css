@@ -228,7 +228,7 @@ img {
   cursor: pointer;
   padding: 8px;
   border-radius: 5px;
-  background-color: #f5b049;
+  background-color: #7c9afd;
   color: var(--txt-color);
   font-size: 32px;
   font-family: Arial, Helvetica, sans-serif;
@@ -322,7 +322,7 @@ img {
   padding: 60px;
   background-image:
     url(../img/car-with-man-removebg-preview.webp),
-    url(../img/autumn-removebg-preview.webp);
+    url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     60px center,
@@ -353,7 +353,7 @@ img {
 .driver-and-passanger-bg-banner{
    background-image:
     url(../img/driver+passenger-ins.webp),
-    url(../img/autumn-removebg-preview.webp);
+    url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
@@ -373,7 +373,7 @@ img {
 .kasko-bg-banner {
   background-image:
     url(../img/img-for-kasko-remove-bg.webp),
-    url(../img/autumn-removebg-preview.webp);
+    url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
@@ -381,7 +381,7 @@ img {
 }
 .travel {
   background-image:
-    url(../img/tourist.webp), url(../img/autumn-removebg-preview.webp);
+    url(../img/tourist.webp), url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
@@ -389,7 +389,7 @@ img {
 }
 .green-card {
   background-image:
-    url(../img/test-img-for-gc.webp), url(../img/autumn-removebg-preview.webp);
+    url(../img/test-img-for-gc.webp), url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
@@ -397,7 +397,7 @@ img {
 }
 .property {
   background-image:
-    url(../img/property.webp), url(../img/autumn-removebg-preview.webp);
+    url(../img/property.webp), url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
@@ -406,7 +406,7 @@ img {
 .medicine-card {
   background-image:
     url(../img/medidcine-without-bg.webp),
-    url(../img/autumn-removebg-preview.webp);
+    url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
@@ -414,7 +414,7 @@ img {
 }
 .health {
   background-image:
-    url(../img/health.webp), url(../img/autumn-removebg-preview.webp);
+    url(../img/health.webp), url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
@@ -422,7 +422,7 @@ img {
 }
 .weapon {
   background-image:
-    url(../img/weapon.webp), url(../img/autumn-removebg-preview.webp);
+    url(../img/weapon.webp), url(../img/rb_542.webp);
   background-repeat: no-repeat, repeat;
   background-position:
     10px center,
